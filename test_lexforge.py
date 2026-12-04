@@ -5,7 +5,7 @@ These tests use only the built-in SYNTHETIC (fictional) demo corpus.
 """
 import json
 
-import app
+import test_lexforge.py
 
 VALID_RECORD = {
     "source_id": "TEST-001",
